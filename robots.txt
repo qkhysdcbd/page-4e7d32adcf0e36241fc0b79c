@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-2eebc01aed.awacm.cn/sitemap.xml
